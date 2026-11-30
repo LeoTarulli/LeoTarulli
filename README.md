@@ -13,7 +13,7 @@ Recent graduate in Data Analytics for Business from CCT College Dublin, with a s
 * Loker Studios: Data visualization, Google analytics GA4, Google Search Console.
 
 
-### 📫 How to reach me: tarullileonardo51@gmail.com
+### 📫 How to reach me: Leonardotarulli@outlook.com
 
 <!--
 **LeoTarulli/LeoTarulli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
